@@ -1,0 +1,292 @@
+/* 
+  Localizable.strings
+  Buffr
+  
+  Created by George Nekwaya on 2025-01-27.
+  Copyright © 2025 Buffr Inc. All rights reserved.
+*/
+
+// MARK: - General
+"app.name" = "Buffr";
+"app.tagline" = "Your Financial Companion";
+"welcome.title" = "Welcome to Buffr";
+"welcome.subtitle" = "Your AI-powered financial companion for Southern Africa";
+
+// MARK: - Navigation
+"nav.dashboard" = "Dashboard";
+"nav.wallet" = "Wallet";
+"nav.transactions" = "Transactions";
+"nav.savings" = "Savings";
+"nav.loans" = "Loans";
+"nav.ai.companion" = "AI Companion";
+"nav.settings" = "Settings";
+"nav.profile" = "Profile";
+
+// MARK: - Authentication
+"auth.login" = "Login";
+"auth.register" = "Register";
+"auth.forgot.password" = "Forgot Password?";
+"auth.email" = "Email";
+"auth.password" = "Password";
+"auth.confirm.password" = "Confirm Password";
+"auth.phone" = "Phone Number";
+"auth.otp" = "Enter OTP";
+"auth.verify" = "Verify";
+"auth.resend.otp" = "Resend OTP";
+
+// MARK: - Dashboard
+"dashboard.title" = "Dashboard";
+"dashboard.balance" = "Account Balance";
+"dashboard.quick.actions" = "Quick Actions";
+"dashboard.recent.transactions" = "Recent Transactions";
+"dashboard.ai.insights" = "AI Insights";
+"dashboard.savings.goals" = "Savings Goals";
+
+// MARK: - Wallet
+"wallet.title" = "Wallet";
+"wallet.total.balance" = "Total Balance";
+"wallet.available.balance" = "Available Balance";
+"wallet.reserved.balance" = "Reserved Balance";
+"wallet.add.money" = "Add Money";
+"wallet.send.money" = "Send Money";
+"wallet.request.money" = "Request Money";
+"wallet.scan.qr" = "Scan QR Code";
+
+// MARK: - Transactions
+"transactions.title" = "Transactions";
+"transactions.all" = "All Transactions";
+"transactions.sent" = "Sent";
+"transactions.received" = "Received";
+"transactions.pending" = "Pending";
+"transactions.failed" = "Failed";
+"transactions.date" = "Date";
+"transactions.amount" = "Amount";
+"transactions.description" = "Description";
+"transactions.status" = "Status";
+
+// MARK: - Savings
+"savings.title" = "Savings";
+"savings.total.savings" = "Total Savings";
+"savings.monthly.savings" = "This Month";
+"savings.goals" = "Savings Goals";
+"savings.create.goal" = "Create Goal";
+"savings.add.money" = "Add Money";
+"savings.auto.save" = "Auto Save";
+"savings.goal.name" = "Goal Name";
+"savings.target.amount" = "Target Amount";
+"savings.target.date" = "Target Date";
+"savings.category" = "Category";
+"savings.priority" = "Priority";
+"savings.progress" = "Progress";
+
+// MARK: - Loans
+"loans.title" = "Loans";
+"loans.available" = "Available Loans";
+"loans.active" = "Active Loans";
+"loans.history" = "Loan History";
+"loans.apply" = "Apply for Loan";
+"loans.amount" = "Loan Amount";
+"loans.term" = "Loan Term";
+"loans.interest.rate" = "Interest Rate";
+"loans.monthly.payment" = "Monthly Payment";
+"loans.total.amount" = "Total Amount";
+
+// MARK: - AI Companion
+"ai.companion.title" = "AI Companion";
+"ai.companion.welcome" = "Welcome to Buffr AI Assistant! I'm here to help you with your financial needs.";
+"ai.companion.placeholder" = "Ask me anything about your finances...";
+"ai.companion.typing" = "AI is typing...";
+"ai.companion.voice.input" = "Voice Input";
+"ai.companion.quick.actions" = "Quick Actions";
+
+// MARK: - Group Lending
+"group.lending.title" = "Group Lending";
+"group.lending.my.groups" = "My Groups";
+"group.lending.available.groups" = "Available Groups";
+"group.lending.create.group" = "Create Group";
+"group.lending.join.group" = "Join Group";
+"group.lending.make.payment" = "Make Payment";
+"group.lending.group.name" = "Group Name";
+"group.lending.member.count" = "Members";
+"group.lending.monthly.contribution" = "Monthly Contribution";
+"group.lending.current.round" = "Current Round";
+
+// MARK: - Seller Verification
+"seller.verification.title" = "Seller Verification";
+"seller.verification.verified.sellers" = "Verified Sellers";
+"seller.verification.pending" = "Pending Verifications";
+"seller.verification.start.verification" = "Start Verification";
+"seller.verification.upload.documents" = "Upload Documents";
+"seller.verification.check.status" = "Check Status";
+"seller.verification.business.name" = "Business Name";
+"seller.verification.category" = "Category";
+"seller.verification.location" = "Location";
+"seller.verification.rating" = "Rating";
+
+// MARK: - Tax Information
+"tax.title" = "Tax Information";
+"tax.calculate" = "Calculate Tax";
+"tax.individual" = "Individual Tax";
+"tax.business" = "Business Tax";
+"tax.income" = "Annual Income";
+"tax.year" = "Tax Year";
+"tax.owed" = "Tax Owed";
+"tax.refund" = "Refund";
+"tax.effective.rate" = "Effective Rate";
+"tax.brackets" = "Tax Brackets";
+
+// MARK: - Common Actions
+"action.save" = "Save";
+"action.cancel" = "Cancel";
+"action.delete" = "Delete";
+"action.edit" = "Edit";
+"action.add" = "Add";
+"action.remove" = "Remove";
+"action.confirm" = "Confirm";
+"action.continue" = "Continue";
+"action.back" = "Back";
+"action.next" = "Next";
+"action.finish" = "Finish";
+"action.retry" = "Retry";
+"action.refresh" = "Refresh";
+"action.share" = "Share";
+"action.copy" = "Copy";
+"action.download" = "Download";
+"action.upload" = "Upload";
+
+// MARK: - Status Messages
+"status.success" = "Success";
+"status.error" = "Error";
+"status.warning" = "Warning";
+"status.info" = "Information";
+"status.loading" = "Loading...";
+"status.completed" = "Completed";
+"status.pending" = "Pending";
+"status.failed" = "Failed";
+"status.cancelled" = "Cancelled";
+
+// MARK: - Error Messages
+"error.network" = "Network connection error. Please check your internet connection.";
+"error.server" = "Server error. Please try again later.";
+"error.invalid.input" = "Invalid input. Please check your data.";
+"error.unauthorized" = "Unauthorized access. Please login again.";
+"error.not.found" = "Resource not found.";
+"error.timeout" = "Request timeout. Please try again.";
+"error.unknown" = "An unknown error occurred.";
+
+// MARK: - Success Messages
+"success.saved" = "Successfully saved";
+"success.updated" = "Successfully updated";
+"success.deleted" = "Successfully deleted";
+"success.sent" = "Successfully sent";
+"success.received" = "Successfully received";
+"success.verified" = "Successfully verified";
+
+// MARK: - Currency
+"currency.symbol" = "N$";
+"currency.name" = "Namibian Dollar";
+"currency.code" = "NAD";
+
+// MARK: - Date and Time
+"date.today" = "Today";
+"date.yesterday" = "Yesterday";
+"date.this.week" = "This Week";
+"date.this.month" = "This Month";
+"date.this.year" = "This Year";
+"time.now" = "Now";
+"time.minutes.ago" = "%d minutes ago";
+"time.hours.ago" = "%d hours ago";
+"time.days.ago" = "%d days ago";
+
+// MARK: - Categories
+"category.general" = "General";
+"category.food" = "Food & Dining";
+"category.transport" = "Transportation";
+"category.shopping" = "Shopping";
+"category.entertainment" = "Entertainment";
+"category.utilities" = "Utilities";
+"category.healthcare" = "Healthcare";
+"category.education" = "Education";
+"category.travel" = "Travel";
+"category.business" = "Business";
+"category.emergency" = "Emergency Fund";
+"category.vacation" = "Vacation";
+"category.home" = "Home";
+"category.car" = "Car";
+"category.wedding" = "Wedding";
+"category.retirement" = "Retirement";
+
+// MARK: - Priorities
+"priority.low" = "Low";
+"priority.medium" = "Medium";
+"priority.high" = "High";
+
+// MARK: - Empty States
+"empty.state.title" = "No Data";
+"empty.state.message" = "There's nothing to show here yet.";
+"empty.state.action" = "Get Started";
+
+// MARK: - Permissions
+"permission.camera" = "Camera access is required to scan QR codes";
+"permission.microphone" = "Microphone access is required for voice input";
+"permission.notifications" = "Notification access is required for alerts";
+"permission.location" = "Location access is required for nearby features";
+
+// MARK: - Onboarding
+"onboarding.welcome.title" = "Welcome to Buffr";
+"onboarding.welcome.subtitle" = "Your AI-powered financial companion";
+"onboarding.features.title" = "Powerful Features";
+"onboarding.features.subtitle" = "Everything you need for financial success";
+"onboarding.security.title" = "Bank-Grade Security";
+"onboarding.security.subtitle" = "Your money and data are always protected";
+"onboarding.ready.title" = "Ready to Start?";
+"onboarding.ready.subtitle" = "Let's set up your financial profile";
+
+// MARK: - Settings
+"settings.title" = "Settings";
+"settings.account" = "Account";
+"settings.security" = "Security";
+"settings.notifications" = "Notifications";
+"settings.privacy" = "Privacy";
+"settings.language" = "Language";
+"settings.currency" = "Currency";
+"settings.about" = "About";
+"settings.help" = "Help & Support";
+"settings.logout" = "Logout";
+
+// MARK: - Invite Friends
+"invite.title" = "Invite Friends";
+"invite.earn.points" = "Earn Buffr Points for every friend who joins!";
+"invite.points.earned" = "Points Earned";
+"invite.next.reward" = "Next Reward";
+"invite.rewards" = "Rewards";
+"invite.methods" = "Invite Methods";
+"invite.referral.code" = "Your Referral Code";
+"invite.view.details" = "View Details";
+"invite.friends" = "Invited Friends";
+"invite.leaderboard" = "Invite Leaderboard";
+"invite.share" = "Share";
+"invite.sms" = "SMS";
+"invite.email" = "Email";
+"invite.social" = "Social Media";
+"invite.qr" = "QR Code";
+"invite.copy.link" = "Copy Link";
+"invite.copy.code" = "Copy Code";
+"invite.send" = "Send Invite";
+"invite.sending" = "Sending...";
+"invite.success" = "Invite sent successfully!";
+"invite.friend.joined" = "Friend joined!";
+"invite.points.awarded" = "Points awarded";
+"invite.welcome.bonus" = "Welcome Bonus";
+"invite.referral.link" = "Referral Link";
+"invite.qr.code" = "QR Code";
+"invite.invite.message" = "Join me on Buffr - Your AI-powered financial companion! Get N$50 welcome bonus + earn Buffr Points for every transaction!";
+
+// MARK: - Help
+"help.title" = "Help & Support";
+"help.faq" = "Frequently Asked Questions";
+"help.contact" = "Contact Support";
+"help.feedback" = "Send Feedback";
+"help.tutorials" = "Tutorials";
+"help.terms" = "Terms of Service";
+"help.privacy" = "Privacy Policy";

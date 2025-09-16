@@ -1,0 +1,292 @@
+/* 
+  Localizable.strings
+  Buffr
+  
+  Created by George Nekwaya on 2025-01-27.
+  Copyright © 2025 Buffr Inc. All rights reserved.
+*/
+
+// MARK: - General
+"app.name" = "Buffr";
+"app.tagline" = "Jou Finansiële Metgesel";
+"welcome.title" = "Welkom by Buffr";
+"welcome.subtitle" = "Jou AI-aangedrewe finansiële metgesel vir Suider-Afrika";
+
+// MARK: - Navigation
+"nav.dashboard" = "Dashboard";
+"nav.wallet" = "Beursie";
+"nav.transactions" = "Transaksies";
+"nav.savings" = "Spaar";
+"nav.loans" = "Lenings";
+"nav.ai.companion" = "AI Metgesel";
+"nav.settings" = "Instellings";
+"nav.profile" = "Profiel";
+
+// MARK: - Authentication
+"auth.login" = "Teken In";
+"auth.register" = "Registreer";
+"auth.forgot.password" = "Wagwoord Vergeet?";
+"auth.email" = "E-pos";
+"auth.password" = "Wagwoord";
+"auth.confirm.password" = "Bevestig Wagwoord";
+"auth.phone" = "Telefoonnommer";
+"auth.otp" = "Voer OTP In";
+"auth.verify" = "Verifieer";
+"auth.resend.otp" = "Stuur OTP Weer";
+
+// MARK: - Dashboard
+"dashboard.title" = "Dashboard";
+"dashboard.balance" = "Rekeningbalans";
+"dashboard.quick.actions" = "Vinnige Aksies";
+"dashboard.recent.transactions" = "Onlangse Transaksies";
+"dashboard.ai.insights" = "AI Insigte";
+"dashboard.savings.goals" = "Spaardoelwitte";
+
+// MARK: - Wallet
+"wallet.title" = "Beursie";
+"wallet.total.balance" = "Totale Balans";
+"wallet.available.balance" = "Beskikbare Balans";
+"wallet.reserved.balance" = "Gereserveerde Balans";
+"wallet.add.money" = "Voeg Geld By";
+"wallet.send.money" = "Stuur Geld";
+"wallet.request.money" = "Versoek Geld";
+"wallet.scan.qr" = "Skandeer QR Kode";
+
+// MARK: - Transactions
+"transactions.title" = "Transaksies";
+"transactions.all" = "Alle Transaksies";
+"transactions.sent" = "Gestuur";
+"transactions.received" = "Ontvang";
+"transactions.pending" = "Hangend";
+"transactions.failed" = "Misluk";
+"transactions.date" = "Datum";
+"transactions.amount" = "Bedrag";
+"transactions.description" = "Beskrywing";
+"transactions.status" = "Status";
+
+// MARK: - Savings
+"savings.title" = "Spaar";
+"savings.total.savings" = "Totale Spaar";
+"savings.monthly.savings" = "Hierdie Maand";
+"savings.goals" = "Spaardoelwitte";
+"savings.create.goal" = "Skep Doelwit";
+"savings.add.money" = "Voeg Geld By";
+"savings.auto.save" = "Outomatiese Spaar";
+"savings.goal.name" = "Doelwit Naam";
+"savings.target.amount" = "Doelwit Bedrag";
+"savings.target.date" = "Doelwit Datum";
+"savings.category" = "Kategorie";
+"savings.priority" = "Prioriteit";
+"savings.progress" = "Vordering";
+
+// MARK: - Loans
+"loans.title" = "Lenings";
+"loans.available" = "Beskikbare Lenings";
+"loans.active" = "Aktiewe Lenings";
+"loans.history" = "Lening Geskiedenis";
+"loans.apply" = "Aansoek vir Lening";
+"loans.amount" = "Lening Bedrag";
+"loans.term" = "Lening Termyn";
+"loans.interest.rate" = "Rente Koers";
+"loans.monthly.payment" = "Maandelikse Betaling";
+"loans.total.amount" = "Totale Bedrag";
+
+// MARK: - AI Companion
+"ai.companion.title" = "AI Metgesel";
+"ai.companion.welcome" = "Welkom by Buffr AI Assistent! Ek is hier om jou te help met jou finansiële behoeftes.";
+"ai.companion.placeholder" = "Vra my enigiets oor jou finansies...";
+"ai.companion.typing" = "AI tik...";
+"ai.companion.voice.input" = "Stem Invoer";
+"ai.companion.quick.actions" = "Vinnige Aksies";
+
+// MARK: - Group Lending
+"group.lending.title" = "Groep Lening";
+"group.lending.my.groups" = "My Groepe";
+"group.lending.available.groups" = "Beskikbare Groepe";
+"group.lending.create.group" = "Skep Groep";
+"group.lending.join.group" = "Sluit by Groep Aan";
+"group.lending.make.payment" = "Maak Betaling";
+"group.lending.group.name" = "Groep Naam";
+"group.lending.member.count" = "Lede";
+"group.lending.monthly.contribution" = "Maandelikse Bydrae";
+"group.lending.current.round" = "Huidige Ronde";
+
+// MARK: - Seller Verification
+"seller.verification.title" = "Verkoper Verifikasie";
+"seller.verification.verified.sellers" = "Geverifieerde Verkopers";
+"seller.verification.pending" = "Hangende Verifikasies";
+"seller.verification.start.verification" = "Begin Verifikasie";
+"seller.verification.upload.documents" = "Laai Dokumente Op";
+"seller.verification.check.status" = "Kontroleer Status";
+"seller.verification.business.name" = "Besigheid Naam";
+"seller.verification.category" = "Kategorie";
+"seller.verification.location" = "Ligging";
+"seller.verification.rating" = "Gradering";
+
+// MARK: - Tax Information
+"tax.title" = "Belasting Inligting";
+"tax.calculate" = "Bereken Belasting";
+"tax.individual" = "Individuele Belasting";
+"tax.business" = "Besigheid Belasting";
+"tax.income" = "Jaarlikse Inkomste";
+"tax.year" = "Belasting Jaar";
+"tax.owed" = "Belasting Verskuldig";
+"tax.refund" = "Terugbetaling";
+"tax.effective.rate" = "Effektiewe Koers";
+"tax.brackets" = "Belasting Skale";
+
+// MARK: - Common Actions
+"action.save" = "Stoor";
+"action.cancel" = "Kanselleer";
+"action.delete" = "Skrap";
+"action.edit" = "Wysig";
+"action.add" = "Voeg By";
+"action.remove" = "Verwyder";
+"action.confirm" = "Bevestig";
+"action.continue" = "Gaan Voort";
+"action.back" = "Terug";
+"action.next" = "Volgende";
+"action.finish" = "Voltooi";
+"action.retry" = "Probeer Weer";
+"action.refresh" = "Verfris";
+"action.share" = "Deel";
+"action.copy" = "Kopieer";
+"action.download" = "Aflaai";
+"action.upload" = "Oplaai";
+
+// MARK: - Status Messages
+"status.success" = "Sukses";
+"status.error" = "Fout";
+"status.warning" = "Waarskuwing";
+"status.info" = "Inligting";
+"status.loading" = "Laai...";
+"status.completed" = "Voltooi";
+"status.pending" = "Hangend";
+"status.failed" = "Misluk";
+"status.cancelled" = "Gekanselleer";
+
+// MARK: - Error Messages
+"error.network" = "Netwerk verbinding fout. Kontroleer asseblief jou internet verbinding.";
+"error.server" = "Bediener fout. Probeer asseblief later weer.";
+"error.invalid.input" = "Ongeldige invoer. Kontroleer asseblief jou data.";
+"error.unauthorized" = "Ongeoorloofde toegang. Teken asseblief weer in.";
+"error.not.found" = "Hulpbron nie gevind nie.";
+"error.timeout" = "Versoek timeout. Probeer asseblief weer.";
+"error.unknown" = "N Onbekende fout het voorgekom.";
+
+// MARK: - Success Messages
+"success.saved" = "Suksesvol gestoor";
+"success.updated" = "Suksesvol opgedateer";
+"success.deleted" = "Suksesvol geskrap";
+"success.sent" = "Suksesvol gestuur";
+"success.received" = "Suksesvol ontvang";
+"success.verified" = "Suksesvol geverifieer";
+
+// MARK: - Currency
+"currency.symbol" = "N$";
+"currency.name" = "Namibiese Dollar";
+"currency.code" = "NAD";
+
+// MARK: - Date and Time
+"date.today" = "Vandag";
+"date.yesterday" = "Gister";
+"date.this.week" = "Hierdie Week";
+"date.this.month" = "Hierdie Maand";
+"date.this.year" = "Hierdie Jaar";
+"time.now" = "Nou";
+"time.minutes.ago" = "%d minute gelede";
+"time.hours.ago" = "%d ure gelede";
+"time.days.ago" = "%d dae gelede";
+
+// MARK: - Categories
+"category.general" = "Algemeen";
+"category.food" = "Kos & Eet";
+"category.transport" = "Vervoer";
+"category.shopping" = "Inkopies";
+"category.entertainment" = "Vermaak";
+"category.utilities" = "Nutsdienste";
+"category.healthcare" = "Gesondheidsorg";
+"category.education" = "Onderwys";
+"category.travel" = "Reis";
+"category.business" = "Besigheid";
+"category.emergency" = "Noodfonds";
+"category.vacation" = "Vakansie";
+"category.home" = "Huis";
+"category.car" = "Motor";
+"category.wedding" = "Troue";
+"category.retirement" = "Aftrede";
+
+// MARK: - Priorities
+"priority.low" = "Laag";
+"priority.medium" = "Medium";
+"priority.high" = "Hoog";
+
+// MARK: - Empty States
+"empty.state.title" = "Geen Data";
+"empty.state.message" = "Daar is nog niks om hier te wys nie.";
+"empty.state.action" = "Begin";
+
+// MARK: - Permissions
+"permission.camera" = "Kamera toegang word benodig om QR kodes te skandeer";
+"permission.microphone" = "Mikrofoon toegang word benodig vir stem invoer";
+"permission.notifications" = "Kennisgewing toegang word benodig vir waarskuwings";
+"permission.location" = "Ligging toegang word benodig vir nabygeleë funksies";
+
+// MARK: - Onboarding
+"onboarding.welcome.title" = "Welkom by Buffr";
+"onboarding.welcome.subtitle" = "Jou AI-aangedrewe finansiële metgesel";
+"onboarding.features.title" = "Kragtige Funksies";
+"onboarding.features.subtitle" = "Alles wat jy nodig het vir finansiële sukses";
+"onboarding.security.title" = "Bank-Graad Sekuriteit";
+"onboarding.security.subtitle" = "Jou geld en data is altyd beskerm";
+"onboarding.ready.title" = "Gereed om te Begin?";
+"onboarding.ready.subtitle" = "Kom ons stel jou finansiële profiel op";
+
+// MARK: - Settings
+"settings.title" = "Instellings";
+"settings.account" = "Rekening";
+"settings.security" = "Sekuriteit";
+"settings.notifications" = "Kennisgewings";
+"settings.privacy" = "Privaatheid";
+"settings.language" = "Taal";
+"settings.currency" = "Geldeenheid";
+"settings.about" = "Oor";
+"settings.help" = "Hulp & Ondersteuning";
+"settings.logout" = "Teken Uit";
+
+// MARK: - Invite Friends
+"invite.title" = "Nooi Vriende";
+"invite.earn.points" = "Verdien Buffr Punte vir elke vriend wat aansluit!";
+"invite.points.earned" = "Punte Verdien";
+"invite.next.reward" = "Volgende Beloning";
+"invite.rewards" = "Belonings";
+"invite.methods" = "Nooi Metodes";
+"invite.referral.code" = "Jou Verwysingskode";
+"invite.view.details" = "Bekyk Besonderhede";
+"invite.friends" = "Genooide Vriende";
+"invite.leaderboard" = "Nooi Ranglys";
+"invite.share" = "Deel";
+"invite.sms" = "SMS";
+"invite.email" = "E-pos";
+"invite.social" = "Sosiale Media";
+"invite.qr" = "QR Kode";
+"invite.copy.link" = "Kopieer Skakel";
+"invite.copy.code" = "Kopieer Kode";
+"invite.send" = "Stuur Uitnodiging";
+"invite.sending" = "Stuur...";
+"invite.success" = "Uitnodiging suksesvol gestuur!";
+"invite.friend.joined" = "Vriend het aangesluit!";
+"invite.points.awarded" = "Punte toegeken";
+"invite.welcome.bonus" = "Welkombonus";
+"invite.referral.link" = "Verwysingsskakel";
+"invite.qr.code" = "QR Kode";
+"invite.invite.message" = "Sluit by my aan op Buffr - Jou AI-aangedrewe finansiële metgesel! Kry N$50 welkombonus + verdien Buffr Punte vir elke transaksie!";
+
+// MARK: - Help
+"help.title" = "Hulp & Ondersteuning";
+"help.faq" = "Gereelde Vrae";
+"help.contact" = "Kontak Ondersteuning";
+"help.feedback" = "Stuur Terugvoer";
+"help.tutorials" = "Tutorials";
+"help.terms" = "Diensvoorwaardes";
+"help.privacy" = "Privaatheid Beleid";

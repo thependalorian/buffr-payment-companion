@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Buffr Payment Companion</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundleGetInfoString</key>
+	<string>Buffr Payment Companion by George Nekwaya</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2025 George Nekwaya. All rights reserved.</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Use Face ID to securely access your Buffr account</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Camera access is needed to scan QR codes for payments</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone access is needed for voice commands with the AI assistant</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Location access helps provide location-based financial services</string>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>Notifications keep you updated about your transactions and account activity</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Access contacts to easily send money to friends and family</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Access photo library to upload documents for verification and profile pictures</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Bluetooth access is required for secure device pairing and NFC payments</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Bluetooth peripheral access is required for secure device communication</string>
+	<key>NFCReaderUsageDescription</key>
+	<string>NFC access is required for contactless payments and secure transactions</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Health data access is used for wellness-based financial incentives and rewards</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Health data updates are used for personalized financial wellness programs</string>
+</dict>
+</plist>
